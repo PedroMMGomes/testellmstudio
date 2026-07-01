@@ -83,4 +83,4 @@ testellmstudio/
 
 ---
 
-<sub>Capa gerada com OpenAI <code>gpt-image-2</code> (score 8 · clutter 3 · texto PT-BR correto).</sub>
+<sub>Capa: OpenAI <code>gpt-image-2</code>.</sub>
