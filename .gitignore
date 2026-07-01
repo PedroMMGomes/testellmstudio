@@ -10,6 +10,9 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
+# snapshot antigo (mantém local, fora do git)
+1.0 - Copy/
+
 # saidas do benchmark
 results/
 resultados/
