@@ -1,0 +1,18 @@
+README hero banner for "testellmstudio" — a benchmark tool for local LLM servers (LM Studio, Ollama, vLLM): measures latency, concurrency and stress limits, and compares servers head-to-head. Thesis: know the real limits of your local LLM server before production.
+
+Editorial isometric 3D illustration, premium tech palette: deep navy base (#0B1E2D), glowing teal/cyan (#22D3EE/#2DD4BF) primary, warm amber (#F59E0B) accent, soft off-white. Dot-grid backdrop. Studio lighting, soft shadows, subtle bloom, high detail. No watermark, no logos.
+
+Composition (wide hero, 3 depth planes, ≤6 visual blocks):
+
+BACKGROUND — navy sky, faint dot-grid, a low teal constellation arc, generous headroom.
+
+MID PLANE (action band):
+- CENTER (hero): a glowing translucent "server stack" — a vertical stack of 3 rounded server cards/tiles, each with a small activity LED (cyan), representing the LLM servers being tested. Around/over it, clean dashboard-style mini-gauges floating: a speedometer/latency gauge (ms), a concurrency counter (e.g., "1·2·4·8" nodes), and a small bar that bends near a red "stress" zone (amber-to-red). The gauges are crisp, premium, clearly telemetry.
+- LEFT: a small "prompt/request" token (a chat bubble or arrow) flowing INTO the server stack — the load being generated.
+- RIGHT (outcome, brightest): a tidy head-to-head comparison panel — two slim bars side by side (one cyan, one amber) of different heights with a small checkmark on the taller one, indicating a winner was found. Soft halo.
+
+FOREGROUND — subtle reflective ground plane catching navy/cyan/amber highlights; faint flowing "load" particles moving left→server→gauges.
+
+Mood: precise, engineering, performance-lab. Hierarchy: the SERVER STACK + GAUGES (center) are protagonists; the comparison bars (right) are the payoff.
+
+Do NOT include: office/business, suits, sales/stock charts, wireframe spheres, money, generic abstract beauty, social icons, watermarks, brand logos.

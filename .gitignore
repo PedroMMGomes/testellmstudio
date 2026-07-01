@@ -1,0 +1,19 @@
+# segredos
+.env
+.env.*
+*.key
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# saidas do benchmark
+results/
+resultados/
+
+# OS
+Thumbs.db
+.DS_Store

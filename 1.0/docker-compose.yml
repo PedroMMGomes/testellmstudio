@@ -1,0 +1,41 @@
+version: "3.8"
+
+services:
+  vllm:
+    image: vllm/vllm-openai:latest
+    container_name: vllm-server
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_NAME=${VLLM_MODEL:-google/gemma-3-4b-it}
+      - HF_TOKEN=${HF_TOKEN:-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}
+      - VLLM_WORKER_MULTIPROC_METHOD=spawn
+      - CUDA_VISIBLE_DEVICES=${VLLM_GPU_DEVICE:-1}
+    command: >
+      --model ${VLLM_MODEL:-google/gemma-3-4b-it}
+      --host 0.0.0.0
+      --port 8000
+      --max-model-len ${VLLM_MAX_MODEL_LEN:-2048}
+      --gpu-memory-utilization ${VLLM_GPU_UTIL:-0.75}
+      --dtype auto
+      --trust-remote-code
+      --enforce-eager
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - huggingface-cache:/root/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 120s
+    restart: unless-stopped
+
+volumes:
+  huggingface-cache:

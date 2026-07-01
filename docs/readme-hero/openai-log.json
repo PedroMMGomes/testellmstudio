@@ -1,0 +1,21 @@
+{
+  "model": "gpt-image-2",
+  "size": "1536x1024",
+  "n": 3,
+  "text": "LIMITE DO SEU LLM LOCAL",
+  "prompt": "README hero banner for \"testellmstudio\" — a benchmark tool for local LLM servers (LM Studio, Ollama, vLLM): measures latency, concurrency and stress limits, and compares servers head-to-head. Thesis: know the real limits of your local LLM server before production.\n\nEditorial isometric 3D illustration, premium tech palette: deep navy base (#0B1E2D), glowing teal/cyan (#22D3EE/#2DD4BF) primary, warm amber (#F59E0B) accent, soft off-white. Dot-grid backdrop. Studio lighting, soft shadows, subtle bloom, high detail. No watermark, no logos.\n\nComposition (wide hero, 3 depth planes, ≤6 visual blocks):\n\nBACKGROUND — navy sky, faint dot-grid, a low teal constellation arc, generous headroom.\n\nMID PLANE (action band):\n- CENTER (hero): a glowing translucent \"server stack\" — a vertical stack of 3 rounded server cards/tiles, each with a small activity LED (cyan), representing the LLM servers being tested. Around/over it, clean dashboard-style mini-gauges floating: a speedometer/latency gauge (ms), a concurrency counter (e.g., \"1·2·4·8\" nodes), and a small bar that bends near a red \"stress\" zone (amber-to-red). The gauges are crisp, premium, clearly telemetry.\n- LEFT: a small \"prompt/request\" token (a chat bubble or arrow) flowing INTO the server stack — the load being generated.\n- RIGHT (outcome, brightest): a tidy head-to-head comparison panel — two slim bars side by side (one cyan, one amber) of different heights with a small checkmark on the taller one, indicating a winner was found. Soft halo.\n\nFOREGROUND — subtle reflective ground plane catching navy/cyan/amber highlights; faint flowing \"load\" particles moving left→server→gauges.\n\nMood: precise, engineering, performance-lab. Hierarchy: the SERVER STACK + GAUGES (center) are protagonists; the comparison bars (right) are the payoff.\n\nDo NOT include: office/business, suits, sales/stock charts, wireframe spheres, money, generic abstract beauty, social icons, watermarks, brand logos. Bold modern sans-serif text overlay reading exactly \"LIMITE DO SEU LLM LOCAL\", centered and clearly legible. Show ONLY this single headline — do NOT add any other labels, captions, callouts or annotations. Keep it to a maximum of 4 visual blocks.",
+  "files": [
+    {
+      "file": "C:\\1Repos\\testellmstudio\\docs\\readme-hero\\openai-1.png",
+      "kb": 1854
+    },
+    {
+      "file": "C:\\1Repos\\testellmstudio\\docs\\readme-hero\\openai-2.png",
+      "kb": 1919
+    },
+    {
+      "file": "C:\\1Repos\\testellmstudio\\docs\\readme-hero\\openai-3.png",
+      "kb": 1821
+    }
+  ]
+}
